@@ -1,0 +1,27 @@
+category: custom
+app: noc_db
+name:
+  en-US: NOC Database Checker
+params:
+  - field: host
+    name:
+      en-US: Target IP
+    type: host
+    required: true
+  - field: port
+    name:
+      en-US: Port Number
+    type: number
+    required: true
+    defaultValue: 3306
+metrics:
+  - name: response_status
+    priority: 0
+    protocol: telnet
+    telnet:
+      host: ^_^host^_^
+      port: ^_^port^_^
+    fields:
+      - field: responseTime
+        type: number
+        unit: ms
