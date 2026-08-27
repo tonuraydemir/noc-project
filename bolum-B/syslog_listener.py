@@ -4,7 +4,7 @@ HOST = "0.0.0.0"
 PORT = 514
 
 def start_syslog_listener():
-    # Create a UDP socket to listen for syslog messages
+   
     sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
     sock.bind((HOST, PORT))
     print(f"[*] NOC Syslog Listener started on UDP {PORT}...")
@@ -12,7 +12,7 @@ def start_syslog_listener():
 
     try:
         while True:
-            # Receive data from the socket (max 1024 bytes)
+         
             data, addr = sock.recvfrom(1024)
             message = data.decode('utf-8', errors='ignore').strip()
             print(f"\n[!] ALERT RECEIVED FROM {addr[0]}:")
