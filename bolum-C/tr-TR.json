@@ -1,0 +1,13 @@
+{
+  "menu": {
+    "dashboard": "NOC Paneli",
+    "monitors": "Aktif İzlemeler",
+    "alerts": "Acil Durum Alarmları",
+    "settings": "Sistem Ayarları"
+  },
+  "alerts": {
+    "critical": "KRİTİK",
+    "warning": "UYARI",
+    "info": "BİLGİ"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "theme": {
+    "name": "NOC Dark Mode",
+    "primaryColor": "#ff4d4f",
+    "backgroundColor": "#141414",
+    "logoPath": "/assets/noc_company_logo.png"
+  },
+  "dashboard": {
+    "refreshIntervalMs": 5000,
+    "showSyslogWidget": true,
+    "showDatabaseStatus": true
+  }
+}
